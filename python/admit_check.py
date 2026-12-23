@@ -77,7 +77,7 @@ DOWNLOAD_WORDS = r"ডাউনলোড|download"
 # এ বছরের সেশন চেনার জন্য (পুরোনো বছরের নোটিশ যেন ভুল করে না ধরে)
 SESSION_WORDS = r"2026\s*[-–]\s*(?:20)?27|২০২৬\s*[-–]\s*(?:২০)?২৭"
 # "পরে জানানো হবে" ধরনের কথা থাকলে ধরব না
-LATER_WORDS = r"পরে\s*জানানো\s*হবে|will\s*be\s*announced|শীঘ্রই|coming\s*soon"
+LATER_WORDS = r"পরে\s*জানানো\s*হবে|ঘোষণা\s*করা\s*হবে|will\s*be\s*announced|to\s*be\s*announced|\bTBA\b|not\s*yet|শীঘ্রই|coming\s*soon"
 
 WINDOW = 200  # শব্দটার আগে-পরে কত অক্ষর পর্যন্ত দেখব
 
